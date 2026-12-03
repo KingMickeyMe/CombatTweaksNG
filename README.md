@@ -11,7 +11,9 @@ It changes how the police and other AI fight, search and respond. Almost everyth
 - **GTA V Enhanced** (story mode). Tested on game version 1.0.1158.x.
 - **Script Hook V for GTA V Enhanced** by Alexander Blade. It includes the ASI loader (`xinput1_4.dll`) that loads this mod.
   - The core tweaks only need the ASI loader.
-  - The in-game menu and the store-robbery features need Script Hook V itself.
+  - The in-game menu and the store-robbery features need Script Hook V itself. (`ScriptHookV.dll`)
+- **A DirectStorage fix** to make sure file are writable and settings get saved.
+- I personally recommend using **TweaksV** as it also has other great features too.
 
 ## Installation
 
